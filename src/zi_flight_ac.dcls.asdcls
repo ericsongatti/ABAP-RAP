@@ -1,0 +1,11 @@
+@EndUserText.label: 'Controle Acesso - CarrierID'
+@MappingRole: true
+define role ZI_FLIGHT_AC {
+    grant
+        select
+            on
+                ZI_FLIGHT
+                    where
+                        ( CarrierId ) = aspect pfcg_auth( ZCARRIERID, ZCARRIERID, ACTVT = '03' );
+                        
+}

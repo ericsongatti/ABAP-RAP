@@ -1,0 +1,7 @@
+@Metadata.layer: #CORE
+annotate entity ZI_FLIGHT
+    with 
+{
+    @EndUserText.label: 'Companhia Aérea'
+    CarrierId;
+}
